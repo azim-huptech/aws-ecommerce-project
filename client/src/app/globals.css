@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --max: 1280px; }
+
+html, body { color: #1F2937; background: #FFFFFF; }
+
+@layer components {
+  .container-x { @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-[var(--max)]; }
+  .btn-primary { @apply inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-brand-leaf text-white font-medium hover:bg-brand-leafLight transition; }
+  .btn-outline { @apply inline-flex items-center justify-center px-5 py-2.5 rounded-full border border-brand-line text-brand-ink hover:border-brand-leaf hover:text-brand-leaf transition; }
+  .card { @apply bg-white rounded-xl border border-brand-line hover:shadow-md transition; }
+  .pill { @apply inline-flex items-center px-2.5 py-1 rounded-full text-xs font-medium; }
+  .input { @apply w-full border border-brand-line rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-brand-leaf/30 focus:border-brand-leaf; }
+}
